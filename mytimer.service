@@ -1,0 +1,5 @@
+[Unit]
+Description=My Timer Service Action
+
+[Service]
+ExecStart=/usr/bin/echo "My Timer Service ran at $(date)"

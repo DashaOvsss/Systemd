@@ -1,0 +1,9 @@
+[Unit]
+Description=My Restart Service
+
+[Service]
+ExecStart=/bin/bash -c 'sleep infinity'
+Restart=always
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=My Timer Service
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=10s
+Unit=myfirst.service
+
+[Install]
+WantedBy=timers.target
+
